@@ -65,35 +65,34 @@ const scene=(i)=>{
   <path d="M40 360 L220 290 L270 320 L520 170 L560 200 L900 40" stroke="#1C6BB8" stroke-width="26" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
   <path d="M870 20 L960 10 L925 95Z" fill="#1C6BB8"/>
   </svg>`};
-const times=`<div class="times">
-  <div class="t main"><div class="h">7:00 PM</div><div class="z">Nepal</div></div>
-  <div class="t"><div class="h">6:45 PM</div><div class="z">India</div></div>
-  <div class="t"><div class="h">1:15 PM</div><div class="z">GMT</div></div>
-  <div class="t"><div class="h">9:15 AM</div><div class="z">US Eastern</div></div></div>`;
+// Date and times come from content.js (C.when). The defaults are the first package's (Fri 19 Mar 2027, 7:00 PM Nepal).
+const W=Object.assign({weekday:'FRIDAY',day:'19 MARCH',year:'2027',label:'19 March 2027',nepal:'7:00 PM',
+  zones:[['7:00 PM','Nepal'],['6:45 PM','India'],['1:15 PM','GMT'],['9:15 AM','US Eastern']]},C.when||{});
+const times=`<div class="times">${W.zones.map((z,k)=>`<div class="t${k?'':' main'}"><div class="h">${z[0]}</div><div class="z">${z[1]}</div></div>`).join('')}</div>`;
 const S=C.speaker;
 const photo=S.photo?`<img class="photo" src="${S.photo}">`:`<div class="photo">${S.initials}</div>`;
 document.getElementById('root').innerHTML=C.slides.map((sl,i)=>{
   let inner='';
   if(sl.type==='savedate')inner=`<div class="kicker">Save the date</div>
-    <div class="big" style="font-size:118px">FRIDAY<br><em>19 MARCH</em><br>2027</div>
+    <div class="big" style="font-size:${sl.size||118}px">${W.weekday}<br><em>${W.day}</em><br>${W.year}</div>
     <div class="role" style="margin-top:30px;color:var(--cream);font-size:36px">with <b style="color:#fff">${S.name}</b></div>
     <div class="role" style="margin-top:6px">${S.role}</div>${times}
     <div class="foot">Online · Free · <span>Register: link in bio</span></div>`;
   else if(sl.type==='speaker')inner=`<div class="kicker">Meet the speaker</div>${photo}
     <div class="name">${S.name}</div><div class="role">${S.role}</div>
     <div class="title">“${S.talk}”</div>
-    <div class="date">FRI 19 MARCH 2027</div>${times}
+    <div class="date">${W.weekday.slice(0,3)} ${W.day} ${W.year}</div>${times}
     <div class="foot">Online · Free · <span>Register: link in bio</span></div>`;
-  else if(sl.type==='journey')inner=`<div class="kicker">One week to go</div>
+  else if(sl.type==='journey')inner=`<div class="kicker">${sl.kicker||'One week to go'}</div>
     <div class="big" style="font-size:68px;margin-top:22px">Her path into <em>economics</em></div>
     <div class="path">${sl.steps.map((s,k)=>`<div class="step${k===sl.steps.length-1?' now':''}"><div class="a">${s[0]}</div><div class="b">${s[1]}</div></div>`).join('')}</div>
     <div class="list"><div class="lh">Ask her about</div><ul>${sl.topics.map(t=>`<li>${t}</li>`).join('')}</ul></div>`;
   else if(sl.type==='today')inner=`<div class="kicker">Live today</div>
     <div class="big" style="font-size:170px;margin-top:24px"><em>TODAY</em></div>
-    <div class="big" style="font-size:64px;margin-top:6px">7:00 PM Nepal time</div>
+    <div class="big" style="font-size:64px;margin-top:6px">${W.nepal} Nepal time</div>
     <div class="name" style="font-size:64px;margin-top:44px">${S.name}</div><div class="role">${S.role}</div>${times}
     <div class="foot">Check your email for the link · <span>Not registered? Link in bio</span></div>`;
-  else if(sl.type==='thanks')inner=`<div class="kicker">TLAE · 19 March 2027</div>${photo}
+  else if(sl.type==='thanks')inner=`<div class="kicker">TLAE · ${W.label}</div>${photo}
     <div class="thanks">Thank you,<br>${S.first}!</div>
     <div class="msg">${sl.text}</div>
     ${sl.takeaways&&sl.takeaways.length?`<div class="list"><div class="lh">What we took away</div><ul>${sl.takeaways.map(t=>`<li>${t}</li>`).join('')}</ul></div>`:''}`;
