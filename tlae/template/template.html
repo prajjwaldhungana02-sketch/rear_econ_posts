@@ -1,0 +1,104 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:"Archivo Black";font-weight:400;src:url(assets/archivo-black-latin-400-normal.woff2)}
+@font-face{font-family:"Work Sans";font-weight:500;src:url(assets/work-sans-latin-500-normal.woff2)}
+@font-face{font-family:"Work Sans";font-weight:500;font-style:italic;src:url(assets/work-sans-latin-500-italic.woff2)}
+@font-face{font-family:"Work Sans";font-weight:700;src:url(assets/work-sans-latin-700-normal.woff2)}
+@font-face{font-family:"Work Sans";font-weight:700;font-style:italic;src:url(assets/work-sans-latin-700-italic.woff2)}
+:root{--navy:#0D2440;--navy2:#143A66;--blue:#1C6BB8;--amber:#F6B22E;--orange:#E9812C;--brown:#6B4329;--cream:#F7F3EA;--sky:#9CC7EE}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#777}
+.s{width:1080px;height:1350px;position:relative;overflow:hidden;font-family:"Work Sans",sans-serif;color:var(--cream);
+  background:radial-gradient(900px 700px at 85% 10%,rgba(28,107,184,.55),transparent 70%),linear-gradient(170deg,var(--navy2) 0%,var(--navy) 60%,#091A30 100%)}
+.dots{position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.09) 2px,transparent 2.5px);background-size:36px 36px;mask-image:linear-gradient(180deg,#000 0%,transparent 75%)}
+.scene{position:absolute;left:0;right:0;bottom:0;height:250px}
+.logo{position:absolute;top:30px;left:34px;width:200px;height:200px;border-radius:18px;box-shadow:0 6px 20px rgba(0,0,0,.35);z-index:5}
+.series{position:absolute;top:64px;right:50px;text-align:right;z-index:5}
+.series .tag{display:inline-block;font-family:"Archivo Black";font-size:58px;letter-spacing:.06em;color:var(--amber);line-height:1}
+.series .full{font-size:24px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--sky);margin-top:10px;line-height:1.3}
+.c{position:absolute;left:80px;right:80px;top:290px;z-index:4;display:flex;flex-direction:column;align-items:center;text-align:center}
+.kicker{background:var(--amber);color:var(--navy);font-family:"Archivo Black";font-size:34px;letter-spacing:.08em;text-transform:uppercase;padding:12px 38px 14px;border-radius:999px}
+.big{font-family:"Archivo Black";line-height:1.02;margin-top:30px;color:#fff}
+.big em{font-style:normal;color:var(--amber)}
+.name{font-family:"Archivo Black";font-size:76px;line-height:1.02;color:#fff;margin-top:18px}
+.role{font-size:34px;font-weight:700;color:var(--sky);margin-top:14px;line-height:1.3}
+.title{font-size:34px;font-style:italic;font-weight:500;line-height:1.35;margin-top:18px;color:var(--cream);max-width:880px}
+.title b{font-style:normal;color:var(--amber)}
+.date{font-family:"Archivo Black";font-size:42px;color:#fff;margin-top:22px;letter-spacing:.02em}
+.times{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:22px;width:100%}
+.t{background:rgba(255,255,255,.08);border:2px solid rgba(156,199,238,.35);border-radius:18px;padding:14px 6px 16px}
+.t .h{font-family:"Archivo Black";font-size:38px;color:#fff;white-space:nowrap}
+.t .z{font-size:22px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--sky);margin-top:4px}
+.t.main{background:var(--amber);border-color:var(--amber)}
+.t.main .h,.t.main .z{color:var(--navy)}
+.foot{margin-top:28px;font-size:32px;font-weight:700;color:var(--cream)}
+.foot span{color:var(--amber)}
+.photo{width:230px;height:230px;border-radius:50%;margin-top:26px;border:8px solid var(--amber);box-shadow:0 10px 30px rgba(0,0,0,.4);object-fit:cover;background:linear-gradient(140deg,var(--blue),var(--navy2));display:flex;align-items:center;justify-content:center;font-family:"Archivo Black";font-size:86px;color:var(--amber)}
+.path{width:100%;margin-top:26px;text-align:left;position:relative;padding-left:70px}
+.path:before{content:"";position:absolute;left:24px;top:22px;bottom:22px;border-left:6px dashed rgba(246,178,46,.7)}
+.step{position:relative;margin-bottom:18px}
+.step:last-child{margin-bottom:0}
+.step:before{content:"";position:absolute;left:-62px;top:6px;width:36px;height:36px;border-radius:50%;background:var(--navy);border:6px solid var(--amber)}
+.step.now:before{background:var(--amber)}
+.step .a{font-family:"Archivo Black";font-size:36px;color:#fff;line-height:1.15}
+.step .b{font-size:28px;font-weight:500;color:var(--sky);margin-top:4px}
+.list{width:100%;margin-top:24px;background:rgba(255,255,255,.07);border-radius:24px;padding:24px 40px;text-align:left}
+.list .lh{font-size:26px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--amber);margin-bottom:12px}
+.list li{list-style:none;font-size:30px;line-height:1.3;padding:4px 0 6px 44px;position:relative}
+.list li:before{content:"";position:absolute;left:4px;top:16px;width:20px;height:20px;border-radius:5px;background:var(--orange);transform:rotate(45deg)}
+.thanks{font-family:"Archivo Black";font-size:120px;line-height:1;color:var(--amber);margin-top:40px}
+.msg{font-size:40px;line-height:1.4;margin-top:30px;max-width:860px}
+.msg b{color:var(--amber)}
+</style></head><body>
+<div id="root"></div>
+<script src="content.js"></script>
+<script>
+const C=window.CONTENT;
+// Rising steps in the logo's colours, with Himalayan ridges behind: the "aspiring" climb.
+const scene=(i)=>{
+  const steps=[[0,300,'#6B4329'],[180,240,'#8A5531'],[360,180,'#E9812C'],[540,120,'#F2A033'],[720,60,'#F6B22E'],[900,0,'#F8C255']];
+  return `<svg viewBox="0 0 1080 420" width="1080" height="250" preserveAspectRatio="none">
+  <path d="M0 250 L120 170 L210 220 L330 110 L430 190 L560 80 L660 170 L770 100 L880 180 L1000 120 L1080 160 V420 H0Z" fill="#1B3F6B" opacity=".55"/>
+  <path d="M330 110 L360 140 L345 138 L330 125 L315 140 L300 134Z M560 80 L592 112 L575 110 L560 96 L545 112 L528 106Z M770 100 L798 128 L784 126 L770 114 L756 128 L742 122Z" fill="#E8F1FA" opacity=".55"/>
+  ${steps.map(([x,y,c])=>`<rect x="${x}" y="${120+y}" width="180" height="${300-y}" fill="${c}"/>`).join('')}
+  <path d="M40 360 L220 290 L270 320 L520 170 L560 200 L900 40" stroke="#1C6BB8" stroke-width="26" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M870 20 L960 10 L925 95Z" fill="#1C6BB8"/>
+  </svg>`};
+// Date and times come from content.js (C.when). The defaults are the first package's (Fri 19 Mar 2027, 7:00 PM Nepal).
+const W=Object.assign({weekday:'FRIDAY',day:'19 MARCH',year:'2027',label:'19 March 2027',nepal:'7:00 PM',
+  zones:[['7:00 PM','Nepal'],['6:45 PM','India'],['1:15 PM','GMT'],['9:15 AM','US Eastern']]},C.when||{});
+const times=`<div class="times">${W.zones.map((z,k)=>`<div class="t${k?'':' main'}"><div class="h">${z[0]}</div><div class="z">${z[1]}</div></div>`).join('')}</div>`;
+const S=C.speaker;
+const photo=S.photo?`<img class="photo" src="${S.photo}">`:`<div class="photo">${S.initials}</div>`;
+document.getElementById('root').innerHTML=C.slides.map((sl,i)=>{
+  let inner='';
+  if(sl.type==='savedate')inner=`<div class="kicker">Save the date</div>
+    <div class="big" style="font-size:${sl.size||118}px">${W.weekday}<br><em>${W.day}</em><br>${W.year}</div>
+    <div class="role" style="margin-top:30px;color:var(--cream);font-size:36px">with <b style="color:#fff">${S.name}</b></div>
+    <div class="role" style="margin-top:6px">${S.role}</div>${times}
+    <div class="foot">Online · Free · <span>Register: link in bio</span></div>`;
+  else if(sl.type==='speaker')inner=`<div class="kicker">Meet the speaker</div>${photo}
+    <div class="name">${S.name}</div><div class="role">${S.role}</div>
+    <div class="title">“${S.talk}”</div>
+    <div class="date">${W.weekday.slice(0,3)} ${W.day} ${W.year}</div>${times}
+    <div class="foot">Online · Free · <span>Register: link in bio</span></div>`;
+  else if(sl.type==='journey')inner=`<div class="kicker">${sl.kicker||'One week to go'}</div>
+    <div class="big" style="font-size:68px;margin-top:22px">Her path into <em>economics</em></div>
+    <div class="path">${sl.steps.map((s,k)=>`<div class="step${k===sl.steps.length-1?' now':''}"><div class="a">${s[0]}</div><div class="b">${s[1]}</div></div>`).join('')}</div>
+    <div class="list"><div class="lh">Ask her about</div><ul>${sl.topics.map(t=>`<li>${t}</li>`).join('')}</ul></div>`;
+  else if(sl.type==='today')inner=`<div class="kicker">Live today</div>
+    <div class="big" style="font-size:170px;margin-top:24px"><em>TODAY</em></div>
+    <div class="big" style="font-size:64px;margin-top:6px">${W.nepal} Nepal time</div>
+    <div class="name" style="font-size:64px;margin-top:44px">${S.name}</div><div class="role">${S.role}</div>${times}
+    <div class="foot">Check your email for the link · <span>Not registered? Link in bio</span></div>`;
+  else if(sl.type==='thanks')inner=`<div class="kicker">TLAE · ${W.label}</div>${photo}
+    <div class="thanks">Thank you,<br>${S.first}!</div>
+    <div class="msg">${sl.text}</div>
+    ${sl.takeaways&&sl.takeaways.length?`<div class="list"><div class="lh">What we took away</div><ul>${sl.takeaways.map(t=>`<li>${t}</li>`).join('')}</ul></div>`:''}`;
+  return `<section class="s" id="s${i+1}"><div class="dots"></div><div class="scene" >${scene(i)}</div>
+    <img class="logo" src="assets/logo.png">
+    <div class="series"><div class="tag">TLAE</div><div class="full">Thinking Like an<br>Aspiring Economist</div></div>
+    <div class="c" style="top:${sl.top||290}px">${inner}</div></section>`}).join('');
+</script>
+</body></html>
