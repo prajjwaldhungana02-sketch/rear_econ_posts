@@ -15,7 +15,7 @@ Social posts go out at **7:00 PM Nepal = 8:15 AM ET**.
 | 2 | Sat 5 Dec | Set up the Zoom meeting and send the calendar invite | Google Calendar, Zoom | emails/02-calendar-invite.txt |
 | 3 | Sat 5 Dec | Make the registration Google Form (baseline questions inside) | Google Forms | registration-form.md |
 | 4 | Mon 7 Dec | **Post 1: Save the date**, registration opens | Facebook, Instagram, LinkedIn | slide-1-save-the-date.png, caption-1-save-the-date.txt |
-| 5 | Tue 8 Dec | Bio and headshot due. Save the photo as photo.jpg, update content.js, re-render | Claude can do this | content.js |
+| 5 | Sat 5 Dec | Bio and photo received (done); posters 2, 3 and 5 re-rendered with them | Done | bio.md, photo.jpg |
 | 6 | Wed 9 Dec | **Post 2: Meet the speaker**, and email the lists | Socials and email (BCC) | slide-2-speaker.png, caption-2-speaker.txt, emails/03-announcement-lists.txt |
 | 7 | Mon 14 Dec | **Post 3: This Friday**, her path, and a reminder to the lists | Socials and email (BCC) | slide-3-journey.png, caption-3-journey.txt, emails/04-reminder-lists.txt |
 | 8 | Tue 15 Dec | Send Jennifer the final details. **Schedule-send** steps 9 and 10 now, and schedule Post 4 in Meta Business Suite | Email, Gmail scheduled send | emails/05-speaker-final-details.txt |
@@ -30,4 +30,4 @@ Social posts go out at **7:00 PM Nepal = 8:15 AM ET**.
 - **[FORM LINK]**: the new registration form (step 3).
 - **[ZOOM LINK]**: the meeting link (step 2).
 - **[ENDLINE LINK]**: the endline survey (copy the TLAE endline form).
-- Her headshot, final bio, talk title and two or three milestones. Posters 2, 3 and 5 show initials, a working title and a placeholder first step until she sends them; only Post 1 is ready to go as is.
+- The talk title. She has not sent one; posters use the working title "From Nsukka to Princeton: Economics, Climate and Energy" (see bio.md).

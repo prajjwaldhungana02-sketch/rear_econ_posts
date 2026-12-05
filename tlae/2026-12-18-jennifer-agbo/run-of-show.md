@@ -7,7 +7,7 @@ Times are US Eastern (Nepal time is 10 hours 45 minutes ahead in December).
 | 7:45 | 6:30 PM | Tech check: sound, screen share, and recording consent | Prajjwal and Jennifer |
 | 7:55 | 6:40 PM | Open the waiting room and admit people. Post the welcome message in chat. | Host |
 | 8:00 | 6:45 PM | Welcome: what REAR Econ is, what TLAE is, house rules (mics off, questions in chat) | Prajjwal |
-| 8:02 | 6:47 PM | Introduce Jennifer (read her final bio) | Prajjwal |
+| 8:02 | 6:47 PM | Introduce Jennifer (read the full bio in bio.md) | Prajjwal |
 | 8:03 | 6:48 PM | Talk: her journey (30 to 35 min) | Jennifer |
 | 8:38 | 7:23 PM | Q&A: questions from the form first, then the chat | Prajjwal moderates |
 | 8:55 | 7:40 PM | Post the endline survey link in chat. Thank Jennifer and plug the next session (Meghana Gaur, Fri 19 Mar 2027) | Prajjwal |
