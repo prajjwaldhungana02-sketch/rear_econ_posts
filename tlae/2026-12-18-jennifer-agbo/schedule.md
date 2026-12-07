@@ -12,22 +12,24 @@ Social posts go out at **7:00 PM Nepal = 8:15 AM ET**.
 |---|---|---|---|---|
 | 0 | Thu 3 Dec | Met Jennifer, agreed Fri 18 Dec, 8 AM ET | In person (done) | |
 | 1 | Fri 4 Dec | Thank her and ask for a bio, headshot and (optional) title and milestones by **Tue 8 Dec** | Gmail draft in pd6805, reply in the invitation thread | emails/01-bio-headshot-request.txt |
-| 2 | Sat 5 Dec | Set up the Zoom meeting and send the calendar invite | Google Calendar, Zoom | emails/02-calendar-invite.txt |
+| 2 | Sat 5 Dec | Set up the Google Meet link and send the calendar invite | Google Calendar, Google Meet | emails/02-calendar-invite.txt |
 | 3 | Sat 5 Dec | Make the registration Google Form (baseline questions inside) | Google Forms | registration-form.md |
-| 4 | Mon 7 Dec | **Post 1: Save the date**, registration opens | Facebook, Instagram, LinkedIn | slide-1-save-the-date.png, caption-1-save-the-date.txt |
-| 5 | Sat 5 Dec | Bio and photo received (done); posters 2, 3 and 5 re-rendered with them | Done | bio.md, photo.jpg |
-| 6 | Wed 9 Dec | **Post 2: Meet the speaker**, and email the lists | Socials and email (BCC) | slide-2-speaker.png, caption-2-speaker.txt, emails/03-announcement-lists.txt |
-| 7 | Mon 14 Dec | **Post 3: This Friday**, her path, and a reminder to the lists | Socials and email (BCC) | slide-3-journey.png, caption-3-journey.txt, emails/04-reminder-lists.txt |
-| 8 | Tue 15 Dec | Send Jennifer the final details. **Schedule-send** steps 9 and 10 now, and schedule Post 4 in Meta Business Suite | Email, Gmail scheduled send | emails/05-speaker-final-details.txt |
+| 4 | Mon 7 Dec, 7 PM Nepal | **Post 1: Announcement** (TLAE 5 look), registration opens | Facebook, Instagram, LinkedIn | classic-1-speaker.png, caption-1-announcement.txt |
+| 5 | Sat 5 Dec | Bio and photo received (done); posters made with them | Done | bio.md, photo.jpg |
+| 6 | Wed 9 Dec | Email the lists | Email (BCC) | emails/03-announcement-lists.txt |
+| 7 | Mon 14 Dec | **Post 2: Reminder** (same poster) and a reminder to the lists | Socials and email (BCC) | classic-1-speaker.png, caption-2-reminder.txt, emails/04-reminder-lists.txt |
+| 8 | Tue 15 Dec | Send Jennifer the final details. **Schedule-send** steps 9 and 10 now, and schedule Post 3 in Meta Business Suite | Email, Gmail scheduled send | emails/05-speaker-final-details.txt |
 | 9 | Thu 17 Dec, 7:00 PM Nepal (8:15 AM ET) | Joining link to registrants in BCC (scheduled on 15 Dec) | Email (BCC) | emails/06-joining-link-registrants.txt |
-| 10 | Fri 18 Dec, 10:00 AM Nepal (Thu 17, 11:15 PM ET) | **Post 4: Today**, and reminder with the link to everyone registered by then (scheduled on 15 Dec, then add late registrants on Fri morning ET) | Socials and email (BCC) | slide-4-today.png, caption-4-today.txt, emails/07-day-of-reminder.txt |
-| 11 | Fri 18 Dec, 7:45 AM ET | Tech check. Session 8:00 to 9:00 AM ET. Endline survey link in chat at 8:55 | Zoom | run-of-show.md |
+| 10 | Fri 18 Dec, 10:00 AM Nepal (Thu 17, 11:15 PM ET) | **Post 3: Today**, and reminder with the link to everyone registered by then (scheduled on 15 Dec, then add late registrants on Fri morning ET) | Socials and email (BCC) | classic-2-today.png, caption-3-today.txt, emails/07-day-of-reminder.txt |
+| 11 | Fri 18 Dec, 7:45 AM ET | Tech check. Session 8:00 to 9:00 AM ET. Endline survey link in chat at 8:55 | Google Meet | run-of-show.md |
 | 12 | Fri 18 Dec, afternoon ET | Thank-you email to Jennifer | Email | emails/08-thank-you-speaker.txt |
-| 13 | Wed 23 Dec | **Post 5: Thank you and takeaways**, and feedback form to attendees (after the 21 Dec exam) | Socials and email (BCC) | slide-5-thanks.png, caption-5-thanks.txt, emails/09-feedback-attendees.txt |
+| 13 | Wed 23 Dec | **Post 4: Thank you and takeaways**, and feedback form to attendees (after the 21 Dec exam) | Socials and email (BCC) | classic-3-thanks.png, caption-4-thanks.txt, emails/09-feedback-attendees.txt |
 | 14 | Mon 28 Dec | Close the feedback form. Record registrations, attendance and feedback in the REAR Notebook | Notebook | |
+
+**Look (user, 7 Dec 2026):** posters and captions follow the TLAE 5 (Shisham Adhikari) post: square cream poster with centred logo, "Presents", orange series title, photo, name, date/time/platform row; caption opens with a question, "We are back with the sixth session...", journey paragraph, bold Date/Time/Platform lines, Register here. Platform is Google Meet, as on TLAE 5. The earlier navy designs are kept in alt-navy/ but are not used.
 
 ## Still to fill in
 - **[FORM LINK]**: the new registration form (step 3).
-- **[ZOOM LINK]**: the meeting link (step 2).
+- **[MEET LINK]**: the meeting link (step 2).
 - **[ENDLINE LINK]**: the endline survey (copy the TLAE endline form).
 - The talk title. She has not sent one; posters use the working title "From Nsukka to Princeton: Economics, Climate and Energy" (see bio.md).

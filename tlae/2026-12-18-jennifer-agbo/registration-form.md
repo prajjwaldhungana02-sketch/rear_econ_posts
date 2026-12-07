@@ -1,13 +1,19 @@
 # Registration form: TLAE with Jennifer Agbo
 
-Make it by Sat 5 Dec 2026, so registration can open with Post 1 on Mon 7 Dec. The quickest way is to copy "REAR Econ TLAE Form" in Drive, rename the copy and edit it as below. The baseline questions go inside this form, so everyone answers them.
+**The form is copied:** [REAR Econ TLAE 6 Form: Jennifer Agbo (18 Dec 2026)](https://docs.google.com/forms/d/1K0VboWq5Q5UH5anBsrS4W87IP463gOePdwL8j4MIR28/edit), a copy of the earlier "REAR Econ TLAE Form" (used for TLAE 2 to 5), in pd6805@princeton.edu's Drive. The original is untouched; Meghana gets her own copy. Claude has no Google Forms editing tool, so open the copy and make these edits (about 5 minutes):
+
+1. Change the form title and description to the text below.
+2. Remove any line that still names Shisham, 17 May or an earlier speaker.
+3. Check the questions against the list below: keep the ones already there, add the missing ones (the baseline block and the question for Jennifer).
+4. Responses tab: link a new sheet "REAR Econ TLAE 6 Jennifer (Responses)".
+5. Send > link > shorten URL, and paste it in place of [FORM LINK] in the captions and emails.
 
 **Title:** Thinking Like an Aspiring Economist: Jennifer Agbo (Princeton) · Fri 18 December 2026
 
 **Description:**
 Jennifer Agbo, a PhD student in Science, Technology and Environmental Policy at Princeton University, shares her journey into economics and policy: the choices along the way, PhD life, and what she wishes she had known.
 Friday, 18 December 2026 · 6:45 PM Nepal | 6:30 PM India | 7:00 PM Bangladesh | 1:00 PM GMT | 8:00 AM US Eastern
-Online and free. We will email you the joining link on Thursday, 17 December.
+Online on Google Meet, and free. We will email you the joining link on Thursday, 17 December.
 
 ## Questions
 1. Full name (short answer, required)
@@ -29,7 +35,7 @@ Online and free. We will email you the joining link on Thursday, 17 December.
 
 **Settings:** collect email addresses, send responses to a new sheet named "REAR Econ TLAE Jennifer (Responses)", and close the form on Fri 18 Dec at 6:00 PM Nepal time (7:15 AM ET).
 
-## Endline survey (link in the Zoom chat at 8:55 AM ET, and in the 23 Dec email)
+## Endline survey (link in the Meet chat at 8:55 AM ET, and in the 23 Dec email)
 Copy "REAR Econ TLAE - Endline survey" and make sure it asks:
 1. Email (to match with the registration)
 2. How likely are you now to pursue graduate study in economics or policy? (1 to 5)
