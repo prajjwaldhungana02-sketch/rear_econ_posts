@@ -6,7 +6,7 @@
 2. Remove any line that still names Shisham, 17 May or an earlier speaker.
 3. Check the questions against the list below: keep the ones already there, add the missing ones (the baseline block and the question for Jennifer).
 4. Responses tab: link a new sheet "REAR Econ TLAE 6 Jennifer (Responses)".
-5. Send > link > shorten URL, and paste it in place of [FORM LINK] in the captions and emails.
+5. Send > link > shorten URL, and paste it in place of https://forms.gle/PCw1hVkhnNVDEWCy7 in the captions and emails.
 
 **Title:** Thinking Like an Aspiring Economist: Jennifer Agbo (Princeton) · Fri 18 December 2026
 

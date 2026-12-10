@@ -29,7 +29,7 @@ Social posts go out at **7:00 PM Nepal = 8:15 AM ET**.
 **Look (user, 7 Dec 2026):** posters and captions follow the TLAE 5 (Shisham Adhikari) post: square cream poster with centred logo, "Presents", orange series title, photo, name, date/time/platform row; caption opens with a question, "We are back with the sixth session...", journey paragraph, bold Date/Time/Platform lines, Register here. Platform is Google Meet, as on TLAE 5. The earlier navy designs are kept in alt-navy/ but are not used.
 
 ## Still to fill in
-- **[FORM LINK]**: the new registration form (step 3).
+- Registration form: https://forms.gle/PCw1hVkhnNVDEWCy7 (done).
 - **[MEET LINK]**: the meeting link (step 2).
 - **[ENDLINE LINK]**: the endline survey (copy the TLAE endline form).
 - The talk title. She has not sent one; posters use the working title "From Nsukka to Princeton: Economics, Climate and Energy" (see bio.md).
