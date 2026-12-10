@@ -5,6 +5,7 @@ window.CONTENT = {
   classic: {
     honorific: "Ms.", affiliation: "PhD Scholar at Princeton University",
     date: "Mar 19, 2027", time: "7 PM (NPT)", timeNote: "9:15 AM ET", platform: "Google Meet",
+    zones: [["7:00 PM", "Nepal"], ["6:45 PM", "India"], ["1:15 PM", "GMT"], ["9:15 AM", "US Eastern"]],
     slides: ["speaker", "today", "thanks"]
   },
   when: {
