@@ -7,42 +7,58 @@
 @font-face{font-family:"Montserrat";font-weight:500;font-style:italic;src:url(assets/montserrat-latin-500-italic.woff2)}
 @font-face{font-family:"Montserrat";font-weight:700;src:url(assets/montserrat-latin-700-normal.woff2)}
 @font-face{font-family:"Montserrat";font-weight:700;font-style:italic;src:url(assets/montserrat-latin-700-italic.woff2)}
-:root{--cream:#F5F3EE;--blue:#1F5DA0;--navy:#1A4C86;--orange:#E07B22;--brown:#5A4636}
+:root{--cream:#F5F3EE;--blue:#1F5DA0;--navy:#1A4C86;--orange:#E07B22;--amber:#F2A033;--brown:#5A4636}
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:#ccc;font-family:"Montserrat",sans-serif}
 .s{position:relative;width:1080px;height:1080px;background:var(--cream);overflow:hidden;margin-bottom:20px;text-align:center;color:var(--blue)}
-.arc{position:absolute;top:0;left:0;width:1080px;height:40px;z-index:3}
-.logo{position:absolute;top:-100px;left:50%;width:360px;height:360px;margin-left:-180px;mix-blend-mode:darken}
-.kick{position:absolute;top:168px;width:100%;font-weight:700;font-style:italic;font-size:30px;color:var(--brown)}
-.ttl{position:absolute;top:212px;width:100%;font-weight:700;font-size:56px;line-height:1.08;color:var(--orange);letter-spacing:.01em}
-.ph{position:absolute;top:350px;left:50%;width:300px;height:330px;margin-left:-150px;border-radius:22px;object-fit:cover;object-position:50% 25%;box-shadow:0 8px 22px rgba(0,0,0,.14)}
-.name{position:absolute;top:712px;width:100%;font-weight:700;font-size:46px;color:var(--blue)}
-.rl{position:absolute;top:768px;width:100%;font-weight:700;font-size:30px;color:var(--blue)}
-.aff{position:absolute;top:820px;width:100%;font-weight:700;font-size:38px;color:var(--orange)}
-.msg{position:absolute;top:840px;left:110px;right:110px;font-weight:500;font-size:38px;line-height:1.35;color:var(--brown)}
+.blob{position:absolute;border-radius:50%}
+.b1{width:520px;height:520px;right:-210px;top:-230px;background:radial-gradient(circle,rgba(242,160,51,.20),rgba(242,160,51,0) 70%)}
+.b2{width:620px;height:620px;left:-260px;bottom:-240px;background:radial-gradient(circle,rgba(31,93,160,.16),rgba(31,93,160,0) 70%)}
+.dots{position:absolute;width:150px;height:110px;background-image:radial-gradient(rgba(26,76,134,.28) 3px,transparent 3.5px);background-size:22px 22px}
+.d1{left:60px;top:400px}.d2{right:60px;top:560px}
+.arc{position:absolute;top:0;left:0;width:1080px;height:60px;z-index:3}
+.logo{position:absolute;top:-58px;left:50%;width:340px;height:340px;margin-left:-170px;mix-blend-mode:darken}
+.kick{position:absolute;top:176px;width:100%;font-weight:700;font-style:italic;font-size:30px;color:var(--brown);display:flex;justify-content:center;align-items:center;gap:18px}
+.kick:before,.kick:after{content:"";width:60px;height:3px;background:var(--amber);border-radius:2px}
+.ttl{position:absolute;top:218px;width:100%;font-weight:700;font-size:58px;line-height:1.06;color:var(--orange);letter-spacing:.01em}
+.pw{position:absolute;top:360px;left:50%;width:290px;height:318px;margin-left:-145px}
+.pw:before{content:"";position:absolute;left:18px;top:18px;right:-18px;bottom:-18px;border-radius:30px;background:var(--amber)}
+.pw:after{content:"";position:absolute;left:-14px;top:-14px;width:90px;height:90px;border-left:6px solid var(--navy);border-top:6px solid var(--navy);border-top-left-radius:38px}
+.ph{position:relative;width:290px;height:318px;border-radius:30px;object-fit:cover;object-position:50% 25%;box-shadow:0 12px 28px rgba(0,0,0,.16);display:block;background:#ddd}
+.name{position:absolute;top:706px;width:100%;font-weight:700;font-size:50px;color:var(--navy)}
+.rl{position:absolute;top:770px;left:50%;transform:translateX(-50%);font-weight:700;font-size:22px;letter-spacing:.18em;text-transform:uppercase;color:#fff;background:var(--blue);padding:7px 22px 6px;border-radius:30px}
+.aff{position:absolute;top:818px;width:100%;font-weight:700;font-size:34px;color:var(--orange)}
+.msg{position:absolute;top:850px;left:110px;right:110px;font-weight:500;font-size:36px;line-height:1.35;color:var(--brown)}
 .msg b{color:var(--orange)}
-.row{position:absolute;top:910px;left:70px;right:70px;display:flex;justify-content:space-between;align-items:center}
-.it{display:flex;align-items:center;gap:16px;font-weight:500;font-size:30px;color:var(--navy);text-align:left;line-height:1.1}
-.it small{display:block;font-size:20px;color:var(--brown);margin-top:4px}
-.it svg{width:52px;height:52px;flex:none}
-.foot{position:absolute;bottom:0;left:0;right:0;height:46px;background:var(--navy);color:#fff;font-weight:500;font-size:22px;line-height:46px;border-radius:14px 14px 0 0}
+.row{position:absolute;top:878px;left:40px;right:40px;display:flex;justify-content:space-between;gap:16px}
+.it{flex:1;display:flex;align-items:center;justify-content:center;gap:14px;height:108px;background:#fff;border-radius:20px;box-shadow:0 6px 16px rgba(26,76,134,.10);border-bottom:5px solid var(--amber);font-weight:700;font-size:26px;color:var(--navy);text-align:left;line-height:1.1}
+.it small{display:block;font-size:19px;font-weight:500;color:var(--brown);margin-top:5px}
+.it svg{width:46px;height:46px;flex:none}
+.it.tz{flex:1.9;gap:12px}
+.tzg{display:grid;grid-template-columns:auto auto;column-gap:22px;row-gap:4px;font-size:22px;font-weight:500;color:var(--brown)}
+.tzg b{font-weight:700;color:var(--navy)}
+.tzg .m b{color:var(--orange)}
+.foot{position:absolute;bottom:0;left:0;right:0;height:52px;background:var(--navy);color:#fff;font-weight:500;font-size:22px;line-height:52px;letter-spacing:.02em}
+.foot span{color:var(--amber);margin:0 14px}
 </style></head><body><div id="root"></div>
 <script src="content.js"></script>
 <script>
-const C=window.CONTENT,S=C.speaker,K=Object.assign({honorific:'',affiliation:S.role,date:'',time:'',timeNote:'',platform:'Google Meet',email:'rearecon2025@gmail.com',slides:['speaker']},C.classic||{});
+const C=window.CONTENT,S=C.speaker,K=Object.assign({honorific:'',affiliation:S.role,date:'',time:'',timeNote:'',platform:'Google Meet',email:'rearecon2025@gmail.com',handle:'@rearecon2025',slides:['speaker']},C.classic||{});
 const ic={
- cal:`<svg viewBox="0 0 48 48" fill="none" stroke="#1A4C86" stroke-width="3"><rect x="5" y="9" width="38" height="34" rx="4"/><path d="M5 18h38M15 4v9M33 4v9"/><g fill="#1A4C86" stroke="none"><rect x="11" y="23" width="5" height="4"/><rect x="21" y="23" width="5" height="4"/><rect x="31" y="23" width="5" height="4"/><rect x="11" y="31" width="5" height="4"/><rect x="21" y="31" width="5" height="4"/><rect x="31" y="31" width="5" height="4"/></g></svg>`,
- clock:`<svg viewBox="0 0 48 48" fill="none" stroke="#1A4C86" stroke-width="3"><circle cx="24" cy="24" r="19"/><path d="M24 12v13l8 5"/></svg>`,
- pin:`<svg viewBox="0 0 48 48" fill="none" stroke="#1A4C86" stroke-width="3"><path d="M24 44s14-14 14-25a14 14 0 0 0-28 0c0 11 14 25 14 25z"/><circle cx="24" cy="19" r="5"/><path d="M12 44h24"/></svg>`};
-const row=`<div class="row"><div class="it">${ic.cal}<div>${K.date}</div></div><div class="it">${ic.clock}<div>${K.time}${K.timeNote?`<small>${K.timeNote}</small>`:''}</div></div><div class="it">${ic.pin}<div>${K.platform}</div></div></div>`;
-const head=(k)=>`<svg class="arc" viewBox="0 0 1080 40" preserveAspectRatio="none"><path d="M0 14 Q540 -6 1080 14" stroke="#1A4C86" stroke-width="10" fill="none"/></svg>
+ cal:`<svg viewBox="0 0 48 48" fill="none" stroke="#1A4C86" stroke-width="3.4"><rect x="5" y="9" width="38" height="34" rx="4"/><path d="M5 18h38M15 4v9M33 4v9"/><g fill="#1A4C86" stroke="none"><rect x="11" y="23" width="5" height="4"/><rect x="21" y="23" width="5" height="4"/><rect x="31" y="23" width="5" height="4"/><rect x="11" y="31" width="5" height="4"/><rect x="21" y="31" width="5" height="4"/><rect x="31" y="31" width="5" height="4"/></g></svg>`,
+ clock:`<svg viewBox="0 0 48 48" fill="none" stroke="#1A4C86" stroke-width="3.4"><circle cx="24" cy="24" r="19"/><path d="M24 12v13l8 5"/></svg>`,
+ pin:`<svg viewBox="0 0 48 48" fill="none" stroke="#1A4C86" stroke-width="3.4"><path d="M24 44s14-14 14-25a14 14 0 0 0-28 0c0 11 14 25 14 25z"/><circle cx="24" cy="19" r="5"/><path d="M12 44h24"/></svg>`};
+const tcell=K.zones?`<div class="it tz">${ic.clock}<div class="tzg">${K.zones.map((z,k)=>`<div class="${k?'':'m'}"><b>${z[0]}</b> ${z[1]}</div>`).join('')}</div></div>`:`<div class="it">${ic.clock}<div>${K.time}${K.timeNote?`<small>${K.timeNote}</small>`:''}</div></div>`;
+const row=`<div class="row"><div class="it">${ic.cal}<div>${K.date}</div></div>${tcell}<div class="it">${ic.pin}<div>${K.platform}</div></div></div>`;
+const head=(k)=>`<div class="blob b1"></div><div class="blob b2"></div><div class="dots d1"></div><div class="dots d2"></div>
+ <svg class="arc" viewBox="0 0 1080 60" preserveAspectRatio="none"><path d="M0 0 H1080 V6 Q540 30 0 6Z" fill="#1A4C86"/><path d="M0 14 Q540 36 1080 14" stroke="#F2A033" stroke-width="4" fill="none"/></svg>
  <img class="logo" src="assets/logo.png"><div class="kick">${k}</div><div class="ttl">THINKING LIKE AN<br>ASPIRING ECONOMIST</div>
- <img class="ph" src="${S.photo}">`;
+ <div class="pw"><img class="ph" src="${S.photo}"></div>`;
 const name=`${K.honorific?K.honorific+' ':''}${S.name}`;
 const make={
  speaker:()=>`${head('Presents')}<div class="name">${name}</div><div class="rl">Speaker</div><div class="aff">${K.affiliation}</div>${row}`,
  today:()=>`${head('Live today')}<div class="name">${name}</div><div class="rl">Speaker</div><div class="aff">${K.affiliation}</div>${row}`,
- thanks:()=>`${head('Thank you')}<div class="name">${name}</div><div class="rl">${K.affiliation}</div><div class="msg">${K.thanks||'for sharing your journey with <b>aspiring economists</b> around the world.'}</div>`
+ thanks:()=>`${head('Thank you')}<div class="name">${name}</div><div class="aff" style="top:772px">${K.affiliation}</div><div class="msg">${K.thanks||'for sharing your journey with <b>aspiring economists</b> around the world.'}</div>`
 };
-document.getElementById('root').innerHTML=K.slides.map((t,i)=>`<section class="s" id="s${i+1}">${make[t]()}<div class="foot">${K.email}</div></section>`).join('');
+document.getElementById('root').innerHTML=K.slides.map((t,i)=>`<section class="s" id="s${i+1}">${make[t]()}<div class="foot">${K.email}<span>•</span>${K.handle}</div></section>`).join('');
 </script></body></html>
